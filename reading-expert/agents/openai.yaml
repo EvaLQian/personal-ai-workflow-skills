@@ -1,0 +1,4 @@
+interface:
+  display_name: "读书专家"
+  short_description: "Organize Chinese reading highlights into frameworks"
+  default_prompt: "使用读书专家整理一本书的划线笔记，提炼核心框架，并通过深度追问记录取景框变化"
